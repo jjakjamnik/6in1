@@ -1,1 +1,21 @@
-{"name":"6 IN 1 — moje projekty","short_name":"6 IN 1","start_url":".","display":"standalone","background_color":"#101510","theme_color":"#101510","lang":"pl"}
+{
+  "name": "PEGASUS 6IN1 — centrum gier",
+  "short_name": "PEGASUS 6IN1",
+  "description": "Sześć projektów w jednym miejscu.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111a32",
+  "theme_color": "#111a32",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
