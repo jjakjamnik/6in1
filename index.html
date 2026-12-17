@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101510">
+<meta name="description" content="6in1 — centrum projektów jjakjamnik">
+<link rel="manifest" href="manifest.webmanifest">
+<title>6 IN 1 — moje projekty</title>
+<style>
+:root{color-scheme:dark;--bg:#101510;--panel:#1a211b;--line:#344238;--muted:#a8b3a8;--lime:#c8f36a;--cream:#f2f1e8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#34452c 0,transparent 55%),var(--bg);color:var(--cream);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+main{width:min(760px,100%);margin:auto;padding: max(28px,env(safe-area-inset-top)) 18px max(30px,env(safe-area-inset-bottom))}
+header{text-align:center;padding:22px 0 28px}.mark{width:74px;height:74px;border:1px solid #71815d;border-radius:22px;margin:0 auto 15px;display:grid;place-items:center;color:var(--lime);font-weight:900;font-size:23px;letter-spacing:-2px;background:#1a2419;box-shadow:0 10px 35px #0006}
+h1{font-size:clamp(34px,9vw,52px);line-height:1;margin:0;letter-spacing:-2px}h1 span{color:var(--lime)}.sub{color:var(--muted);margin:10px 0 0;font-size:14px}
+.section{display:flex;align-items:center;justify-content:space-between;margin:0 2px 12px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:1fr;gap:11px}
+.project{background:linear-gradient(145deg,#202a21,#171e18);border:1px solid var(--line);border-radius:17px;padding:15px;display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:center}
+.num{width:40px;height:40px;border-radius:12px;background:#303d2d;color:var(--lime);display:grid;place-items:center;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}
+.name{font-weight:750;font-size:16px}.status{font-size:12px;color:var(--muted);margin-top:3px}
+.actions{grid-column:2;display:flex;gap:9px;margin-top:-3px}
+a{color:inherit;text-decoration:none}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:36px;padding:7px 13px;border-radius:10px;font-size:12px;font-weight:750;letter-spacing:.3px}
+.open{background:var(--lime);color:#182012}.repo{border:1px solid #526052;color:#d4ddd0}
+footer{text-align:center;color:#718071;font-size:11px;margin:25px 0 0}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}.project{grid-template-columns:42px 1fr}.actions{grid-column:2}.section{margin-top:8px}}
+</style>
+</head>
+<body><main>
+<header><div class="mark">6<span style="color:#f2f1e8">/</span>1</div><h1>6 IN <span>1</span></h1><p class="sub">Jedno miejsce. Sześć projektów.</p></header>
+<div class="section"><span>Twoje projekty</span><span>01 — 06</span></div>
+<section class="grid" aria-label="Lista projektów">
+<article class="project"><div class="num">01</div><div><div class="name">Contra Vietnam</div><div class="status">Gra · wersja przeglądarkowa</div></div><div class="actions"><a class="btn open" href="https://jjakjamnik.github.io/contra-vietnam/">OTWÓRZ</a><a class="btn repo" href="https://github.com/jjakjamnik/contra-vietnam">REPO</a></div></article>
+<article class="project"><div class="num">02</div><div><div class="name">Magic Jewels</div><div class="status">Gra logiczna · klejnoty</div></div><div class="actions"><a class="btn open" href="https://jjakjamnik.github.io/magic-jewels-world/">OTWÓRZ</a><a class="btn repo" href="https://github.com/jjakjamnik/magic-jewels-world">REPO</a></div></article>
+<article class="project"><div class="num">03</div><div><div class="name">Autostopem przez świat</div><div class="status">Gra podróżnicza</div></div><div class="actions"><a class="btn open" href="https://jjakjamnik.github.io/autostopem-przez-swiat/">OTWÓRZ</a><a class="btn repo" href="https://github.com/jjakjamnik/autostopem-przez-swiat">REPO</a></div></article>
+<article class="project"><div class="num">04</div><div><div class="name">Kapslowy Wyścig</div><div class="status">Prototyp · przed publikacją</div></div><div class="actions"><span class="btn repo">WKRÓTCE</span><a class="btn repo" href="https://github.com/jjakjamnik">GITHUB</a></div></article>
+<article class="project"><div class="num">05</div><div><div class="name">Pixel Ski Jump Manager</div><div class="status">Manager skoków · adres gry do podłączenia</div></div><div class="actions"><a class="btn repo" href="https://github.com/jjakjamnik/pixel-ski-jump-manager">REPOZYTORIUM</a></div></article>
+<article class="project"><div class="num">06</div><div><div class="name">Album Tablic</div><div class="status">Kolekcja tablic rejestracyjnych</div></div><div class="actions"><a class="btn open" href="https://jjakjamnik.github.io/album-tablic/">OTWÓRZ</a><a class="btn repo" href="https://github.com/jjakjamnik/album-tablic">REPO</a></div></article>
+</section>
+<footer>6 IN 1 · CENTRUM PROJEKTÓW</footer>
+</main></body></html>
